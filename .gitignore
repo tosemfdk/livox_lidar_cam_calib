@@ -1,0 +1,31 @@
+.DS_Store
+
+# Local environments and tool state
+.venv/
+.uv-cache/
+.omx/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local raw sensor data and generated calibration artifacts
+data/
+outputs/
+*.bag
+*.db3
+*.mcap
+*.pcd
+*.ply
+*.npy
+*.npz
+
+# Per-capture datasets and debug/visualization outputs
+lidar_calib/lidar_calib_*/
+lidar_calib/*_debug*/
+lidar_calib/**/passthrough_debug*/
+lidar_calib/**/plane_filter_debug*/
+lidar_calib/**/plane_filter_debug_*/
+lidar_calib/**/image_processing_debug*/
+lidar_calib/**/extrinsic_debug*/
+lidar_calib/**/rgb_colorized_joint*/

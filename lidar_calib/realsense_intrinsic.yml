@@ -1,0 +1,27 @@
+%YAML:1.0
+---
+nb_camera: 1
+camera_0:
+   camera_matrix: !!opencv-matrix
+      rows: 3
+      cols: 3
+      dt: d
+      data: [ 602.67991775128519, 0., 321.40607074071954, 0.,
+          603.24811474916351, 255.87074469949764, 0., 0., 1. ]
+   distortion_vector: !!opencv-matrix
+      rows: 1
+      cols: 5
+      dt: d
+      data: [ 0.030677480758436598, 0.50569847109540544,
+          0.0023319303176375468, -0.002259486639755007,
+          -1.78567003855249 ]
+   distortion_type: 0
+   camera_group: 0
+   img_width: 640
+   img_height: 480
+   camera_pose_matrix: !!opencv-matrix
+      rows: 4
+      cols: 4
+      dt: d
+      data: [ 1., 0., 0., 0., 0., 1., 0., 0., 0., 0., 1., 0., 0., 0., 0.,
+          1. ]
